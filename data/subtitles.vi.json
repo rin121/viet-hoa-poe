@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "description": "Map chuỗi phụ đề/caption EN (đã chuẩn hóa) → tiếng Việt",
+  "entries": [
+    {
+      "key": "welcome to wraeclast",
+      "text": "Chào mừng đến Wraeclast."
+    },
+    {
+      "key": "who are you",
+      "text": "Ngươi là ai?"
+    }
+  ]
+}

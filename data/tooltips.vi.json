@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "lines": {
+    "shortsword": "Kiếm ngắn",
+    "wrapped quarterstaff": "Gậy dài bọc",
+    "quarterstaff": "Gậy dài",
+    "lesser iron rune": "Đá khắc Sắt (nhỏ)",
+    "martial weapon: 14% increased physical damage": "Vũ khí cận chiến: Tăng 14% sát thương vật lý",
+    "wand or staff: 25% increased spell damage": "Đũa hoặc gậy: Tăng 25% sát thương phép",
+    "armour: 14% increased armour, evasion and energy shield": "Giáp: Tăng 14% giáp, né tránh và khiên năng lượng",
+    "place into an empty augment socket": "Gắn vào ô augment trống trên vũ khí hoặc giáp để áp dụng hiệu ứng.",
+    "once socketed it cannot be retrieved": "Sau khi gắn không tháo ra được nhưng có thể thay bằng augment khác.",
+    "amount in inventory:": "Số lượng trong túi:",
+    "stack size:": "Số lượng chồng:",
+    "increased maximum life": "Tăng sinh lực tối đa",
+    "adds fire damage to attacks": "Thêm sát thương lửa vào đòn đánh",
+    "requirements: level": "Yêu cầu: cấp",
+    "item level:": "Cấp độ vật phẩm:"
+  },
+  "items": {
+    "lesser iron rune": {
+      "text": "ĐÁ KHẮC SẮT (NHỎ)\nSố lượng chồng: 1/10\nĐá khắc\n\nVũ khí cận chiến: Tăng 14% sát thương vật lý\nĐũa hoặc gậy: Tăng 25% sát thương phép\nGiáp: Tăng 14% giáp, né tránh và khiên năng lượng\n\nGắn vào ô augment trống trên vũ khí hoặc giáp để áp dụng hiệu ứng. Sau khi gắn không tháo ra được nhưng có thể thay bằng augment khác.\n\nSố lượng trong túi: 1",
+      "match": [
+        "lesser iron rune",
+        "iron rune",
+        "martial weapon",
+        "wand or staff",
+        "increased spell damage",
+        "cannot be retrieved",
+        "augment socket",
+        "amount in inventory"
+      ]
+    },
+    "wrapped quarterstaff": {
+      "text": "GẬY DÀI BỌC\nGậy dài · Cấp độ vật phẩm 3\n\nSát thương vật lý: 7-12\nTỉ lệ chí mạng: 10.00%\nĐòn đánh mỗi giây: 1.40\n\nChưa giám định",
+      "match": [
+        "wrapped quarterstaff",
+        "quarterstaff"
+      ]
+    }
+  }
+}

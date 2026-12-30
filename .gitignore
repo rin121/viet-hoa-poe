@@ -1,0 +1,41 @@
+# Build / publish
+bin/
+obj/
+publish-temp/
+publish-multifile/
+*.exe
+*.dll
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+
+# Local config
+config.ini
+
+# Logs & cache
+logs/
+**/__pycache__/
+*.pyc
+
+# GGPK blobs & CDN
+backup-ggpk/
+data/backup-ggpk/
+data/ggpk-vi/
+data/ggpk-vi-inplace/
+data/ggpk-vi-quest-only/
+data/ggpk-known/
+data/ggpk-live-check/
+data/ggpk-extract/
+data/ggpk-csd/
+data/source-dat/
+data/cdn-en/
+data/extract-skills/
+data/mt-backup-*/
+data/fonts/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vs/
+*.user
+*.suo

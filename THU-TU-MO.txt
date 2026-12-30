@@ -1,0 +1,14 @@
+=== CÁCH CHƠI (ĐƠN GIẢN) ===
+
+Sau khi chạy Cai-Viet-Hoa.bat một lần:
+
+  Desktop → icon **Path of Exile 2** (Desktop công cộng / Public)
+
+  → Chọn **Tiếng Việt** (overlay) hoặc **English gốc**
+  → Tick **Nhớ lựa chọn** nếu không muốn hỏi lại
+
+Trong game vẫn để **Language = English** (GGG).
+Giữ **Ctrl** + hover item để xem dịch tooltip.
+
+Khôi phục icon game cũ: đổi tên file
+  `Path of Exile 2 (chi game GGG).lnk` → `Path of Exile 2.lnk`
