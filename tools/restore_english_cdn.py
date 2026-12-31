@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 from __future__ import annotations
-import os, shutil, subprocess, urllib.request
+import os, re, shutil, subprocess, sys, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -47,7 +48,58 @@ def download(rel: str) -> Path:
     urllib.request.urlretrieve(BASE + rel, dest)
     return dest
 
+def installed_patch() -> str:
+    """Newest CDN version the client reported in its logs."""
+    for log in ('LatestClient.txt', 'Client.txt'):
+        p = ROOT.parent / 'logs' / log
+        if p.exists():
+            with p.open('rb') as f:
+                f.seek(max(0, p.stat().st_size - 8_000_000))
+                hits = re.findall(rb'Web root: https://patch-poe2\.poecdn\.com/([0-9.]+)/', f.read())
+            if hits:
+                return hits[-1].decode()
+    raise RuntimeError('Cannot find CDN version in client logs; start the game once.')
+
+
+def fetch_all() -> int:
+    """Download every English DAT and CSD for the installed version into data/ggpk-en/<version>."""
+    ver = installed_patch()
+    base = f'https://patch-poe2.poecdn.com/{ver}/Bundles2/'
+    bundles = BUNDLES if ver == PATCH else CDN / ver / 'Bundles2'
+    out = ROOT / 'data' / 'ggpk-en' / ver
+    out.mkdir(parents=True, exist_ok=True)
+
+    def get(rel: str) -> None:
+        dest = bundles.joinpath(*rel.split('/'))
+        if dest.exists() and dest.stat().st_size > 0:
+            return
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        tmp = dest.with_suffix('.part')
+        for attempt in range(4):
+            try:
+                urllib.request.urlretrieve(base + rel, tmp)
+                os.replace(tmp, dest)
+                return
+            except OSError:
+                if attempt == 3:
+                    raise
+
+    get('_.index.bin')
+    listing = out / 'index.tsv'
+    subprocess.run([str(EXE), '--list', str(bundles), str(listing)], check=True)
+    rows = [l.split('\t') for l in listing.read_text(encoding='utf-8').splitlines() if l]
+    with ThreadPoolExecutor(8) as ex:
+        list(ex.map(get, sorted({r[2] for r in rows})))
+    todo = out / 'files.txt'
+    todo.write_text('\n'.join(r[0] for r in rows), encoding='utf-8')
+    subprocess.run([str(EXE), '--tree', str(bundles), str(out), str(todo)], check=True)
+    print(f'extracted {len(rows)} files for {ver} -> {out}')
+    return 0
+
+
 def main() -> int:
+    if '--all' in sys.argv:
+        return fetch_all()
     BUNDLES.mkdir(parents=True, exist_ok=True)
     idx = BUNDLES / '_.index.bin'
     if not idx.exists():

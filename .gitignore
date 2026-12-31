@@ -39,3 +39,9 @@ Thumbs.db
 .vs/
 *.user
 *.suo
+
+# New pipeline working data
+data/vi-work/
+data/ggpk-en/
+data/ggpk-vi-*/
+

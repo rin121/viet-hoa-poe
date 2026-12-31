@@ -25,13 +25,17 @@ using var ggpk = new BundledGGPK(ggpkPath, false);
 var patchedBundles = new Dictionary<BundleRecord, byte[]>();
 var count = 0;
 
-foreach (var file in Directory.GetFiles(dir))
+// A "data" subtree keeps real GGPK paths; flat files use the legacy naming.
+var tree = Directory.Exists(Path.Combine(dir, "data"));
+var files = tree ? Directory.GetFiles(Path.Combine(dir, "data"), "*", SearchOption.AllDirectories) : Directory.GetFiles(dir);
+foreach (var file in files)
 {
     var name = Path.GetFileName(file);
-    var path = ToGgpkPath(name);
+    var path = tree ? Path.GetRelativePath(dir, file).Replace('\\', '/') : ToGgpkPath(name);
     if (!ggpk.Index.TryGetFile(path, out var fr) || fr is null)
     {
         Console.WriteLine("SKIP unknown " + name + " -> " + path);
+        if (tree) return 5;
         continue;
     }
     var blob = File.ReadAllBytes(file);

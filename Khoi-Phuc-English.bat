@@ -35,6 +35,7 @@ copy /Y "%BAK%\*.datc64" "%RESTORE%\" >nul
 copy /Y "%BAK%\*.csd" "%RESTORE%\" >nul
 
 "%PATCH%" "%GGPK%" "%RESTORE%"
+python "%~dp0tools\vi\apply.py" restore
 
 set "LOOSE=%~dp0..\Data\Balance"
 if exist "%LOOSE%\BaseItemTypes.datc64" del /F /Q "%LOOSE%\BaseItemTypes.datc64"

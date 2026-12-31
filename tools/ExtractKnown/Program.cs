@@ -6,6 +6,30 @@ if (args.Length < 2)
     return 1;
 }
 
+if (args[0] == "--bundles")
+{
+    using var g = new BundledGGPK(args[1], false);
+    var lines = new List<string>();
+    foreach (var path in File.ReadAllLines(args[2]).Where(s => s.Length > 0))
+        if (g.Index.TryGetFile(path, out var fr) && fr is not null)
+            lines.Add(path + "\t" + fr.BundleRecord.Path);
+    File.WriteAllLines(args[3], lines);
+    return 0;
+}
+
+if (args[0] == "--tree")
+{
+    using var g = new BundledGGPK(args[1], false);
+    foreach (var path in File.ReadAllLines(args[3]).Where(s => s.Length > 0))
+    {
+        if (!g.Index.TryGetFile(path, out var fr) || fr is null) { Console.Error.WriteLine("MISS " + path); return 2; }
+        var dest = Path.Combine(args[2], path);
+        Directory.CreateDirectory(Path.GetDirectoryName(dest)!);
+        File.WriteAllBytes(dest, fr.Read().ToArray());
+    }
+    return 0;
+}
+
 var ggpkPath = args[0];
 var outDir = args[1];
 Directory.CreateDirectory(outDir);

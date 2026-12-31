@@ -109,7 +109,7 @@ def verify_dat(name: str, blob: bytes, mapping: dict[str, str]) -> None:
             raise RuntimeError("CurrencyItems missing Transmutation description")
         print("  currency description OK:", want)
     if name.endswith("BaseItemTypes.datc64"):
-        want = mapping["Orb of Transmutation"]
+        want = "Orb of Transmutation"
         if want not in texts:
             raise RuntimeError("BaseItemTypes missing Orb of Transmutation name")
         print("  item name OK:", want)
@@ -179,7 +179,7 @@ def _is_description_only(en: str, gems: set[str]) -> bool:
 def mapping_for_dat(name: str, mapping: dict[str, str]) -> dict[str, str]:
     gems = set(skill_gem_names())
     if name.endswith("BaseItemTypes.datc64"):
-        return {en: vi for en, vi in mapping.items() if en not in gems}
+        return {}  # item names stay English
     if name.endswith("ActiveSkills.datc64"):
         return {en: vi for en, vi in mapping.items() if _is_description_only(en, gems)}
     return mapping
