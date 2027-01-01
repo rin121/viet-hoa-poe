@@ -1,0 +1,251 @@
+105	Chills and Freezes you inflict encase enemies in crystals.
+107	Click (or type /dance) to dance!
+108	Click this item to export and send your current character to Grinding Gear Games staff for use in the Hall of Grandmasters unique map.
+109	Click this item, then left click the item you wish to gift wrap.
+110	Click this item, then left click the item you wish to take the appearance from, then left click the item you wish to apply it to.
+116	Command them to swoop down and eviscerate other players' pets.
+117	Completing a trade causes currency to rain from above.
+120	Contains a beast that demands on you to feed it by embracing your bloodlust.
+121	Contains an unknown item.
+122	Contains the Colossal Snake Egg Stash Skin, Colossal Hatchling Well and Colossal Hatchling Salvage Bench.
+123	Contains the Flaming Eyes, Spectacles, Blindfold, Black Sekhema and Mutewind Helmet Attachments.
+125	Corpses in your presence putrefy, rot, spoil and fester!
+127	Crafting gems with gemcutter's prisms or vaal orbs plays extra effects for all to see.
+128	Crafting items causes a Kalguuran Priest to materialise, infusing your item with Runic brilliance.
+129	Create a vibrant aurora above your character.
+130	Create swirling dark fireworks above your character.
+136	Creates an invisible warp destination in your hideout, acting as a target for matching warp runes.
+139	Critical Hits from Spells will exorcise the ghosts of your enemies.
+140	Critical hits make them send out their best warriors.
+141	Critical strikes cause blades to appear and slice at your enemies.
+147	Defeating a Pinnacle Boss unlocks a new tier with a different coat variation, there are 9 tiers that can be unlocked.
+154	Destroys one item to apply its appearance to another.
+158	Displays a vast amount of power when you gain levels.
+159	Divination cards pulled from stacked decks are displayed above your head for all to witness.
+164	Draws the blood of slain enemies and funnels it into your weapon.
+169	Elemental wisps surround your head, which flare after you take fire, lightning, or cold damage.
+172	Enemies spray a torrent of blood when hit.
+173	Enemies stunned from attacks will have an out-of-body experience.
+174	Enemy hits cause molten lava to spurt from your body.
+175	Equips to both pet slots.
+177	Export your current character as a grandmaster
+181	Feed them a corpse and watch them grow!
+183	Fish are released upon opening containers.
+188	Flasks you use cause blood-sucking insects to appear on you.
+189	Floating jellyfish become charged with electricity over time and funnel that electricity into your character whenever you use a lightning skill.
+190	Flowers spring up from the corpses of nearby slain enemies.
+193	For more information, visit www.pathofexile.com/grandmasters
+197	Gaining souls for Vaal skills causes your armour to run with blood.
+198	General Marceus Lioneye takes command of your Elegant Hubris Jewel, firing barrages of arrows when you're on a killing spree.
+199	Gift wrap an item, which can then be dropped on the ground for anyone to collect.
+213	Grants you the summon barrel ability, which can be used to create a new home for your pet raccoon.
+226	High Roller Ventor's Gamble lets you celebrate your luck whenever you pick up a unique item, and blame the dice when you die.
+228	Hitting demons attempts to exorcise them, and defeating demons has a chance to banish their souls to the depths below.
+229	Hitting enemies causes cosmic energy to spill out into the area around them.
+230	Hitting enemies with the Shattering Weapon effect causes crystals to form on them.
+237	Identifying items will cause exploding books to appear nearby.
+238	If you die while wearing them, the phoenix within takes flight, returning to land on your back when you revive.
+239	If you stand still, you attract butterflies that flutter around you.
+240	If your life gets low, it responds in kind.
+241	Ignites you inflict take on a demonic appearance.
+251	Impales a beating heart upon a sword, dagger, or wand
+252	Impenetrable Olroth's Resolve locks down your ward UI when activated and conjures a ring of Kalguuran shields around your character.
+253	Increases to spell block chance form an arcane barrier over the shield, which surges when you block a spell.
+263	It also displays the total amount of lifeforce you have used, or used within a specific League.
+264	It also replaces your Frenzy Charges with floating shards.
+265	It amplifies the deaths of Rare Monsters you kill.
+266	It amplifies the deaths of Unique Monsters you kill.
+267	It attempts to syphon energy from those nearby, resorting to torment when their efforts fail.
+268	It becomes energised when you reach maximum frenzy, endurance or power charges.
+269	It breathes fire at nearby enemies.
+270	It calls down automaton lightning bolts to strike items as you pick them up.
+271	It calls down celestial lightning bolts to strike items as you pick them up.
+272	It calls down divine lightning bolts to strike items as you pick them up.
+273	It calls down lightning bolts to strike items as you pick them up.
+274	It calls forth a holy warrior who summons a portal from their sword as you approach.
+275	It causes items you pick up to orbit you in an ethereal cloud of loot until you leave the area.
+276	It causes souls to be ejected from your body upon using a Vaal Skill Gem.
+277	It changes the appearance of your bow, its arrows, and displays arrows notched on your bow based on how many you fired in your last attack.
+278	It conjures a demon to imprison the souls of unique enemies you kill.
+279	It converts the appearance of the corresponding charge type to match your new hairdo.
+280	It creates miniature planets which your Endurance, Frenzy and Power Charges orbit.
+281	It deforms and flows around hits you take.
+282	It displays a rune of sovereignty above you that improves the more auras you have affecting you.
+283	It displays a rune of sovereignty above you that improves the more total reserved spirit you have.
+284	It emits leaves and golden petals when you approach Waypoints, bursting around you upon activating them.
+285	It features a spider that lies in wait for its next victim to approach.
+286	It floats in a cloud of fragments around you, reforming to block hits.
+287	It glows when there is a Chaos Orb on the ground, letting out a shockwave when that currency is picked up.
+288	It glows when there is a Exalted Orb on the ground, letting out a shockwave when that currency is picked up.
+289	It glows when there is a Vaal Orb on the ground, letting out a shockwave when that currency is picked up.
+290	It grants you a skill that can target party members in towns or anyone in your hideout to temporarily transform them into a cat.
+291	It grants you the ability to flip a coin, for when you just can't decide.
+300	It has different effects depending on whether the portal leads to an outdoor or indoor area, or a town or hideout.
+301	It leaves trails of lightning behind you and periodically calls down lighting while you are idle.
+302	It locks onto unique enemies before obliterating them with a laser from the heavens.
+303	It opens a gate to the nether realm when you approach, and considerately closes up when you walk away.
+304	It periodically throws pebbles at others when you are idle.
+305	It points to the highest-rarity monster you can see, and shines based upon their rarity.
+306	It powers up if you have used a skill in the past 8 seconds.
+307	It ramps up as you build a kill streak, building pressure and releasing it when your streak ends.
+308	It reforms if you haven't taken damage recently.
+309	It releases a stream of mischievous spirits that toy with your surroundings.
+310	It replicates when using travel skills, spreading its scuttling spawn before reforming shortly after.
+311	It scans nearby players to make sure they're suitable for entry.
+312	It spreads disease across the ground in town areas.
+313	It summons a floating dagger above rare and unique enemies you hit.
+314	It summons a marble statue from the heavens to finish off unique monsters you defeat.
+315	It summons a towering ancient to crush unique monsters you kill, reducing them to a bloody pulp.
+316	It surges with electrical energy based on the number of skills you have used recently.
+317	It swims through the earth behind you.
+318	It visualises your character's energy shield as a protective bubble that becomes more intense the more energy shield you have.
+319	It warps you through space whenever you use a travel skill.
+320	It will use a healing beam effect on you whenever you're gaining life.
+322	Items you pick up are scanned before they are sucked into your back pocket.
+323	Its appearance becomes more impressive based on your item rarity bonus.
+324	Its appearance scales with your intelligence.
+325	Its appearance scales with your spell damage.
+326	Its effect changes in Part 2 of the campaign and again in Maps, indicating what tier of map you're playing.
+327	Its effect plays while the affected Amethyst Flask is being used.
+328	Its effect plays while the affected Flask is being used.
+329	Its effect plays while the affected Gold Flask is being used.
+330	Its effect plays while the affected Hybrid Flask is being used.
+331	Its effect plays while the affected Life Flask is being used.
+332	Its effect plays while the affected Mana Flask is being used.
+333	Its effect plays while the affected Sulphur Flask is being used.
+334	Its effect plays while the affected Utility Flask is being used.
+335	Its effect scales with the highest level chaos spell that you have used in the area.
+336	Its effect scales with the number of fire skills you have used in the last 16 seconds.
+337	Its effect scales with the number of hits you have blocked in the last 30 seconds.
+338	Its effect scales with the number of lightning skills you have used in the last 16 seconds.
+339	Its effect scales with your character level.
+340	Its effect scales with your cold resistance.
+341	Its effect scales with your elemental resistances.
+342	Its effect scales with your fire resistance.
+343	Its effect scales with your lightning resistance.
+344	Its effect scales with your maximum number of Frenzy Charges.
+345	Its effect scales with your movement speed.
+346	Its effect scales with your percentage of current life.
+347	Its effect scales with your percentage of current mana.
+348	Its effects and appearance becomes more grand as the highest total gem levels in your equipment increases.
+349	Its improves the more Affliction Challenges you complete, the second tier leaving a trail of flowers in your wake.
+350	Its needles stab deep into you whenever you are recovering life over time.
+351	Its on-kill effect scales with your item rarity bonus and the innate bonus of the monsters you slay.
+352	Its vibrancy changes based on your current percentage of energy shield.
+353	Its vibrancy changes based on your current percentage of life.
+354	Its visuals get more impressive the more Affliction Challenges you complete, causing your health globe and flasks to be consumed by night lotus vines at the final tier.
+355	Its visuals get more impressive the more Affliction Challenges you complete, with the final tier causing enemies to explode with petals when slain.
+356	Its visuals get more impressive the more Affliction Challenges you complete, with the third tier causing your blood to be replaced with blooming flowers.
+357	Jade crystals erupts from your body as your dexterity increases.
+359	Keeps record of your gold income and expenses.
+360	Keeps track of how many items you've identified of each Rarity.
+361	Keeps track of the number of White, Yellow and Red Waystones you have completed.
+362	Keeps track of the number of White, Yellow, Red, and Tier 17 Maps you have completed.
+363	Killing cursed enemies has a chance to release plagued frogs.
+370	Lantern Bearer's Annihilating Light changes the appearance of your Annihilating Light.
+371	Lapis crystals erupts from your body as your intelligence increases.
+372	Launches celestial fireworks into the air when you slay a unique enemy, and when you are killed.
+373	Launches demonic fireworks into the air when you slay a unique enemy, and when you are killed.
+374	Launches divine fireworks into the air when you slay a unique enemy, and when you are killed.
+375	Launches harlequin fireworks into the air when you slay a unique enemy, and when you are killed.
+376	Launches sunprism fireworks into the air when you slay a unique enemy, and when you are killed.
+377	Leave pools of mist in your wake that disperse when an enemy steps on them.
+381	Light refracts through your character, creating beautiful patterns on the ground around it.
+387	Link skills attach to the top of the ancient skull and power it up.
+389	Magic Utility Flasks enabled by Mageblood drain directly into your bloodstream.
+392	Manipulate the cube to try solve it, or let it continuously scramble.
+393	May your critical hits resonate across Wraeclast!
+396	Metal, flesh and bones melt off of you as you lose life.
+399	Mist bursts out of rare enemies you kill.
+400	Mist spirits spawn around you and are absorbed into your helmet.
+401	Mist spurts from you when you are hit.
+403	More items traded equals more raining trash!
+404	More runes accumulate around you the more experience points you gain, raining down on you when you level up.
+405	Moving leaves trapped souls in your wake, trying to break free.
+406	Nearby corpses of slain enemies radiate, allowing you to gather their souls when you walk near.
+407	Nearby enemies send the imprisoned evil into a frenzy, while deaths provide it with souls to feast upon.
+408	Nearby slain enemies to be consecrated and laid to rest.
+439	Performs a rousing dance!
+442	Picking up items leaves behind a writhing mass of maggots.
+443	Pin this scroll to display it in the social panel
+446	Poisons you inflict cover enemies in black tar.
+453	Power surges through your head when you have power charges available to use.
+454	Primordial Starforge thrums with celestial energy, and transfers that energy to enemies you shock.
+455	Primordial Voidforge thrums with void energy, and transfers that energy to enemies you shock.
+456	Projectiles fired take on a celestial form while your Dying Sun is active.
+457	Provides a shortcut to your Cosmetics Menu.
+458	Quartz crystals erupts from your body as your attributes increases.
+459	Quartz crystals slowly encase you when you are stationary.
+460	Queen Hyrri Ngamaku takes command of your Lethal Pride Jewel, dazzling enemies when you stun them.
+466	Rare and Unique enemies are struck by a powerful bolt when slain.
+467	Raw divinity bursts from your character when you use a skill.
+469	Recovers the most recent cosmetic effect on an item
+471	Removes the appearance of an armour slot item
+472	Removes the effect on the player from the flask that this effect is applied to.
+473	Removes the visual effects on the player from arctic armour, purity of ice, discipline, purity of fire, herald of ash, herald of ice, herald of thunder, purity of lightning, blasphemy, plague bearer, malice, elemental conflux, herald of plague, elemental invocation, barrier invocation, reaper's invocation, wind dancer, time of need, magma barrier, overwhelming presence, scavenged plating, attrition and herald of blood.
+474	Removes the visual effects on the player from arctic armour, tempest shield, blood rage, molten shell, plague bearer, phase run, petrified blood, withering step, any aura, any blasphemied curse, or any herald gem.
+475	Removes your headdress, leaving only a bloody stump
+522	Resummon them to change their appearance!
+524	Ride through Wraeclast like a true ruler!
+525	Right click this item then left click a body armour slot item to apply it.
+528	Ruby crystals slowly encase you when you are stationary.
+531	Salvage surplus microtransactions to create a new one.
+532	Sapphire crystals slowly encase you when you are stationary.
+542	Shift between elements based on the element type of your last-used skill, or select your favourite element to display.
+544	Shocks you inflict are applied by orbiting void spirits.
+545	Shoots a golden web when you are stationary that scuttling spiders make home.
+546	Skate your way across Wraeclast!
+547	Skulls of slain rare enemies whirl around you like trophies and become enraged when you are near a rare enemy you are yet to kill.
+550	Soul Cage Shavronne's Wrappings shines more brightly the more energy shield you have.
+559	Stormweaver Nebulis gains power the more cold and lightning damage you deal.
+562	Summoned eyes match the Abyss Jewels socketed in it.
+563	Summoning two of these pets causes your colony to grow even further.
+569	Summons a line of Ants as a pet that you can conduct.
+570	Summons a Primal Harvest Apparition when you use an intelligence skill.
+571	Summons a trio of Goblins that celebrate your triumphs and mock your deaths.
+572	Summons a Vivid Harvest Apparition when you use a dexterity skill.
+573	Summons a Wild Harvest Apparition when you use a strength skill.
+586	Surf your way through Wraeclast!
+587	Swarms circle you when you are leeching energy shield.
+588	Swarms circle you when you are leeching life.
+589	Swarms circle you when you are leeching mana.
+592	Takes the place of the crawler in Delves, lighting your surroundings and laying down cables.
+593	Taking damage causes it to crumble, revealing the crimson core inside.
+597	The attached scrolls burn away as you cast spells.
+599	The Beast of Burden becomes more encumbered as your inventory fills.
+600	The blood on the cape variant increases as you build up a killstreak.
+603	The chestpiece empties when you use a cooldown skill and refills as its cooldown recovers, causing a burst of magic when the cooldown is ready.
+605	The Cocooning Melding of the Flesh envelopes your character in a protective bubble when you take elemental damage.
+606	The Consuming Ooze Pet bounces alongside you and devours corpses in your wake, spitting out a tidy pile of bones.
+607	The corpses of slain enemies are infected with fungal growths.
+610	The crystals shatter upon their death, flying out into the area around them.
+611	The dagger ticks down as the enemy loses life, impaling them on death.
+612	The default UI for turning in divination cards is replaced with an oracle-themed version.
+613	The Demonic Gull replaces summoned lesser shrines with unholy abominations.
+619	The Ethereal Fusing Effect displays the results of your fusing attempts, and invites other players to join in the celebration when you get a 6-link.
+621	The fiery wings remain on you throughout the current area.
+622	The first item is destroyed but can later be recovered by shift clicking the transformed item.
+623	The first item is destroyed but can later be recovered.
+624	The flame within the lantern grows hotter as you cast spells.
+626	The force within your Void Battery grows as your maximum number of power charges increases.
+630	The Grim Reaper Apparition possesses your character, appearing for any Rare or Unique enemies you slay.
+632	The Gunpowder Foot Attachment straps explosives to your legs, dispersing lit gunpowder behind you.
+634	The hoard grows larger based on the contents of your stash tab with the Currency Affinity set, or the contents of your Currency Stash Tab.
+635	The horns on this helmet will glow in the same colour as your equipped Spirit Warden character skin.
+641	The Maven's Back Attachment expands the more Endurance charges you have, with the orbs activating when you gain charges.
+642	The Maven's Back Attachment expands the more Endurance, Frenzy or Power charges you have, with the orbs activating when you gain charges.
+643	The Maven's Back Attachment expands the more Frenzy charges you have, with the orbs activating when you gain charges.
+644	The Maven's Back Attachment expands the more Power charges you have, with the orbs activating when you gain charges.
+645	The more monsters you kill, the more bloodsoaked you become.
+649	The portal becomes dormant if you are too far away from it, causing the crows to take to the skies.
+650	The power of the sun radiates from your body, getting more and more intense as you use skills and emitting solar flares as you run.
+651	The power within grows the more enemies you curse.
+652	The Radiant Orb of Chance Extra Effect projects the outcome of items you've used an Orb of Chance on above your head.
+653	The Reinforced Amethyst Resistance Flask causes your Amethyst Flask to project a shield wall while active.
+654	The Reinforced Ruby Resistance Flask causes your Ruby Flask to project a shield wall while active.
+655	The Reinforced Sapphire Resistance Flask causes your Sapphire Flask to project a shield wall while active.
+656	The Reinforced Topaz Resistance Flask causes your Topaz Flask to project a shield wall while active.
+657	The runes radiate the more souls you gain for your Vaal Skills, and the dragon lets out a burst of flames when you use a Vaal Skill.
+658	The sacred seedling grows based on how much lifeforce you funnel into your items.
+659	The second variation of this disables the ambient audio.
+660	The seed within this Map Device expands its grasp on your hideout the more maps you complete on your Atlas.
